@@ -17,7 +17,7 @@ export const siteConfig = {
     "Comunicação visual de alto padrão: letras caixa, letreiros luminosos, fachadas comerciais, impressão 3D e projetos especiais, do projeto à instalação.",
 
   /** URL final do site, sem barra no fim. Usada em SEO, sitemap e Open Graph. */
-  url: "https://www.seudominio.com.br",
+  url: "https://verticeprojetosvisuais.com.br",
 
   contact: {
     /** WhatsApp só com números, com DDI e DDD. Ex.: "5581999999999" */
@@ -26,7 +26,7 @@ export const siteConfig = {
     whatsappMessage: "Olá, VÉRTICE! Vim pelo site e quero falar sobre um projeto.",
     /** Telefone exibido (formato livre). Ex.: "(81) 99999-9999" */
     phoneDisplay: "(81) 99960-7812",
-    email: "",
+    email: "contato.verticecv@gmail.com",
     /** Usuário do Instagram sem @. Ex.: "verticecv" */
     instagram: "verticepv_",
   },

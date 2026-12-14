@@ -89,8 +89,8 @@ Escolha **uma** das opções e cadastre as variáveis. Em desenvolvimento, use o
 
 ```
 RESEND_API_KEY=re_xxxxxxxx
-CONTACT_TO_EMAIL=orcamentos@seudominio.com.br
-CONTACT_FROM_EMAIL=Site Vértice <site@seudominio.com.br>
+CONTACT_TO_EMAIL=contato.verticecv@gmail.com
+CONTACT_FROM_EMAIL=Site Vértice <site@verticeprojetosvisuais.com.br>
 ```
 
 Cada solicitação chega por e-mail com os dados, a descrição e os anexos. O "Responder" já vai para o e-mail do cliente.
@@ -135,7 +135,7 @@ O site também roda em qualquer hospedagem Node.js (`npm run build && npm start`
 ## 7. SEO — checklist depois de publicar
 
 - [ ] `url`, cidade, UF e área de atendimento preenchidos em `site.ts`
-- [ ] Cadastrar o site no **Google Search Console** e enviar `https://seudominio/sitemap.xml`
+- [ ] Cadastrar o site no **Google Search Console** e enviar `https://verticeprojetosvisuais.com.br/sitemap.xml`
 - [ ] Criar/atualizar o **Perfil da Empresa no Google** com o mesmo nome, telefone e endereço do site
 - [ ] Trocar as imagens demonstrativas por fotos reais, com `alt` descritivo
 - [ ] Testar o compartilhamento do link no WhatsApp (imagem gerada em `/opengraph-image`)
