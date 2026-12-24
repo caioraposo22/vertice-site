@@ -1,5 +1,5 @@
 import { ButtonLink } from "@/components/ui/Button";
-import { HeroVisual } from "@/components/ui/MetalV";
+import { HeroBuild } from "@/components/ui/build/HeroBuild";
 import { AutoplayVideo } from "@/components/ui/AutoplayVideo";
 import { hero } from "@/content/sections";
 import { siteConfig } from "@/config/site";
@@ -7,13 +7,13 @@ import { siteConfig } from "@/config/site";
 export function Hero() {
   return (
     <section id="inicio" aria-labelledby="hero-title" className="relative isolate overflow-hidden border-b border-line pt-[var(--header-h)]">
-      {/* Visual: vídeo (se configurado em site.ts) ou o V metálico */}
+      {/* Visual: vídeo (se configurado em site.ts) ou a letra caixa 3D se montando */}
       {siteConfig.heroVideo ? (
         <div className="absolute inset-0 -z-10">
           <AutoplayVideo className="h-full w-full object-cover opacity-50" src={siteConfig.heroVideo} aria-hidden />
         </div>
       ) : (
-        <HeroVisual className="relative -z-10 mx-auto -mb-4 mt-2 h-[300px] w-[120%] max-w-none -translate-x-[8%] animate-[rise_1.2s_cubic-bezier(.2,.7,.2,1)_both] md:absolute md:-right-[90px] md:top-[-20px] md:mx-0 md:mb-0 md:mt-0 md:h-[780px] md:w-[780px] md:translate-x-0 lg:-right-[40px]" />
+        <HeroBuild className="relative z-0 mx-auto -mb-2 mt-2 h-[340px] w-full max-w-none animate-[rise_1.2s_cubic-bezier(.2,.7,.2,1)_both] md:absolute md:-right-[90px] md:top-[-20px] md:mx-0 md:mb-0 md:mt-0 md:h-[780px] md:w-[780px] md:translate-x-0 lg:-right-[40px]" />
       )}
 
       <div className="container pb-20 pt-6 md:pb-24 md:pt-20">

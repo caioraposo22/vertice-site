@@ -10,7 +10,7 @@ export const nav = [
 
 export const hero = {
   eyebrow: "Comunicação visual / Fabricação digital",
-  title: "Sua marca merece ser vista.",
+  title: "Ideias que ganham forma.",
   text: "Transformamos ideias em projetos de comunicação visual, unindo tecnologia, design e fabricação especializada.",
   primaryCta: { label: "Conheça nossas soluções", href: "#solucoes" },
   secondaryCta: { label: "Ver projetos", href: "#projetos" },
@@ -40,7 +40,7 @@ export const engineering = {
 
 export const portfolio = {
   eyebrow: "Projetos em destaque",
-  title: "Ideias que ganham forma.",
+  title: "Do projeto à vitrine.",
   note: "Galeria em montagem: as imagens são demonstrações ilustrativas e serão substituídas por fotografias de projetos reais.",
 };
 

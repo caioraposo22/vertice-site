@@ -21,7 +21,7 @@ export default function OgImage() {
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1, textTransform: "uppercase" }}>Sua marca merece ser vista.</div>
+          <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1, textTransform: "uppercase" }}>Ideias que ganham forma.</div>
           <div style={{ marginTop: 28, fontSize: 28, color: "#8A8A8A" }}>Letras caixa · Fachadas · Letreiros luminosos · Impressão 3D</div>
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
