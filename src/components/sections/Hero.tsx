@@ -13,7 +13,7 @@ export function Hero() {
           <AutoplayVideo className="h-full w-full object-cover opacity-50" src={siteConfig.heroVideo} aria-hidden />
         </div>
       ) : (
-        <HeroBuild className="relative z-0 mx-auto -mb-2 mt-2 h-[340px] w-full max-w-none animate-[rise_1.2s_cubic-bezier(.2,.7,.2,1)_both] md:absolute md:-right-[90px] md:top-[-20px] md:mx-0 md:mb-0 md:mt-0 md:h-[780px] md:w-[780px] md:translate-x-0 lg:-right-[40px]" />
+        <HeroBuild className="relative z-0 mx-auto -mb-2 mt-2 h-[420px] w-full max-w-none animate-[rise_1.2s_cubic-bezier(.2,.7,.2,1)_both] md:absolute md:-right-[90px] md:top-[-20px] md:mx-0 md:mb-0 md:mt-0 md:h-[780px] md:w-[780px] md:translate-x-0 lg:-right-[40px]" />
       )}
 
       <div className="container pb-20 pt-6 md:pb-24 md:pt-20">
